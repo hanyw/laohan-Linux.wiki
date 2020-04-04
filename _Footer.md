@@ -1,0 +1,1 @@
+![跟老韩学Linux](http://q894own45.bkt.clouddn.com/laohan.jpg)
