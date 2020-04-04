@@ -2,7 +2,9 @@
 ><<跟老韩学LInux>>书籍代码
 欢迎大家学习交流
 
->老韩（韩艳威）的计算机IT技术分享专用博客，专注于Linux系统工程师、Linux应用架构师、Python运维开发、HTML、CSS、JavaScript，以及Flask、Django、VUE等技术与框架的分享。 《跟老韩学Linux运维》已出版。 京东和当当链接如下。
+>老韩（韩艳威）的计算机IT技术分享专用博客，专注于Linux系统工程师、Linux应用架构师、Python运维开发、HTML、CSS、JavaScript，以及Flask、Django、VUE等技术与框架的分享。 
+<br />
+《跟老韩学Linux运维》已出版。 京东和当当链接如下。
 https://item.jd.com/12456795.html?dist=jd 
 http://product.dangdang.com/25581114.html
 
