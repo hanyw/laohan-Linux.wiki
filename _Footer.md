@@ -9,7 +9,7 @@
 《跟老韩学Web前端快速入门》系列图书目前修订中。 
 读者QQ群：225308766
 
-![跟老韩学Linux](http://q894own45.bkt.clouddn.com/laohan.jpg)
+![跟老韩学Linux](http://cdn.laohan-linux.com/weixin.jpg)
 <br />
 京东链接https://item.jd.com/12456795.html?dist=jd 
 当当链接http://product.dangdang.com/25581114.html
